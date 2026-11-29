@@ -1,4 +1,4 @@
-# CampusFest Mumbai Growth Center (Challenge A: Attendee Growth)
+# CampusFest Mumbai Growth Center ( A: Attendee Growth)
 Shalmali Rode, IIT Bombay, Roll no. 23b2440. Streamlit app + Supabase Postgres + Google Gemini (free API tier).
 
 ## What it does
